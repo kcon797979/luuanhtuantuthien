@@ -1,0 +1,6 @@
+@import "tailwindcss";
+body{background:#F5F8FA;color:#172B4D;font-family:"Be Vietnam Pro",system-ui,sans-serif}
+html{scroll-behavior:smooth}
+.btn{display:inline-block;border-radius:10px;padding:.65rem 1rem;background:#087F8C;color:#fff;font-weight:600;cursor:pointer}
+.alt{background:#fff;color:#087F8C;border:1px solid #087F8C}
+.field{border:1px solid #c5d0da;border-radius:10px;padding:.65rem;background:#fff;min-width:0}
